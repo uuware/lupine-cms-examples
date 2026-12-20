@@ -1,0 +1,21 @@
+{
+  "name": "cms-cards-app",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The card gallery as an app: groups of cards made in the designer (/admin), each with its layout, card and background; every page comes from the server and is kept for offline use. One code base for iOS, Android, macOS, Windows and the web.",
+  "lupineNative": {
+    "name": "LupineCmsCards",
+    "title": "卡片广场",
+    "id": "com.uuware.lupine.cmscards",
+    "entry": {
+      "native": "src/index.native.tsx",
+      "test": "src/index.test.tsx",
+      "web": "src/index.web.tsx"
+    }
+  },
+  "dependencies": {
+    "lupine.cms": "^1.0.1",
+    "lupine.native.components": "^1.1.6",
+    "lupine.native.core": "^1.1.8"
+  }
+}
