@@ -1,0 +1,31 @@
+{
+  "name": "cms-book-app",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The book site as an app: every page comes from the server (made in the designer at /admin) and is kept for offline use; the reader and the cover are blocks of the app. One code base for iOS, Android, macOS, Windows and the web.",
+  "lupineNative": {
+    "name": "LupineCmsBook",
+    "title": "开卷书屋",
+    "id": "com.uuware.lupine.cmsbook",
+    "env": [
+      "CMS_PACK_KEY"
+    ],
+    "entry": {
+      "native": "src/index.native.tsx",
+      "test": "src/index.test.tsx",
+      "web": "src/index.web.tsx"
+    }
+  },
+  "dependencies": {
+    "lupine.cms": "^1.0.1",
+    "lupine.native.components": "^1.1.6",
+    "lupine.native.core": "^1.1.8"
+  },
+  "lupineCms": {
+    "pack": {
+      "name": "cms-book",
+      "site": "http://cms-book.app.localhost:12080",
+      "out": "src/pages.lcp"
+    }
+  }
+}
