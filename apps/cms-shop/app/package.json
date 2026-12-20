@@ -1,0 +1,31 @@
+{
+  "name": "cms-shop-app",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The shop as an app: every page comes from the server (made in the designer at /admin) and is kept for offline use; the cart is the app's (blocks of the app). One code base for iOS, Android, macOS, Windows and the web.",
+  "lupineNative": {
+    "name": "LupineCmsShop",
+    "title": "露平咖啡",
+    "id": "com.uuware.lupine.cmsshop",
+    "env": [
+      "CMS_PACK_KEY"
+    ],
+    "entry": {
+      "native": "src/index.native.tsx",
+      "test": "src/index.test.tsx",
+      "web": "src/index.web.tsx"
+    }
+  },
+  "dependencies": {
+    "lupine.cms": "^1.0.1",
+    "lupine.native.components": "^1.1.6",
+    "lupine.native.core": "^1.1.8"
+  },
+  "lupineCms": {
+    "pack": {
+      "name": "cms-shop",
+      "site": "http://cms-shop.app.localhost:12080",
+      "out": "src/pages.lcp"
+    }
+  }
+}
