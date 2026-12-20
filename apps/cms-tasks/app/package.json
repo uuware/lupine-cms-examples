@@ -1,0 +1,21 @@
+{
+  "name": "cms-tasks-app",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Team tasks as an app: teams joined by a code, a board and a calendar of tasks, comments and notices, made in the designer (/admin); every page comes from the server. One code base for iOS, Android, macOS, Windows and the web.",
+  "lupineNative": {
+    "name": "LupineCmsTasks",
+    "title": "团队任务",
+    "id": "com.uuware.lupine.cmstasks",
+    "entry": {
+      "native": "src/index.native.tsx",
+      "test": "src/index.test.tsx",
+      "web": "src/index.web.tsx"
+    }
+  },
+  "dependencies": {
+    "lupine.cms": "^1.0.1",
+    "lupine.native.components": "^1.1.6",
+    "lupine.native.core": "^1.1.8"
+  }
+}
