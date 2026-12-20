@@ -1,0 +1,21 @@
+{
+  "name": "cms-money-app",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A money book as an app: what was spent and earned, by category and by month (charts), budgets, recurring entries, a CSV download, entries kept on the phone while offline; made in the designer (/admin), every page comes from the server. One code base for iOS, Android, macOS, Windows and the web.",
+  "lupineNative": {
+    "name": "LupineCmsMoney",
+    "title": "记账",
+    "id": "com.uuware.lupine.cmsmoney",
+    "entry": {
+      "native": "src/index.native.tsx",
+      "test": "src/index.test.tsx",
+      "web": "src/index.web.tsx"
+    }
+  },
+  "dependencies": {
+    "lupine.cms": "^1.0.1",
+    "lupine.native.components": "^1.1.6",
+    "lupine.native.core": "^1.1.8"
+  }
+}
