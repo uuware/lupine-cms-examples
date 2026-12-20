@@ -1,0 +1,21 @@
+{
+  "name": "cms-booking-app",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Bookings of a salon as an app: services, staff and their hours, the free times of a day, a booking (never twice the same time), cancelling, reminders, a day schedule for the staff, reviews; made in the designer (/admin), every page comes from the server. One code base for iOS, Android, macOS, Windows and the web.",
+  "lupineNative": {
+    "name": "LupineCmsBooking",
+    "title": "预约",
+    "id": "com.uuware.lupine.cmsbooking",
+    "entry": {
+      "native": "src/index.native.tsx",
+      "test": "src/index.test.tsx",
+      "web": "src/index.web.tsx"
+    }
+  },
+  "dependencies": {
+    "lupine.cms": "^1.0.1",
+    "lupine.native.components": "^1.1.6",
+    "lupine.native.core": "^1.1.8"
+  }
+}
